@@ -1,4 +1,5 @@
 /*Given an integer array arr, return true if there are three consecutive odd numbers in the array. Otherwise, return false.*/
+
 bool threeConsecutiveOdds(int* arr, int arrSize) {
     int a=arrSize, yes=0 ,i;
     if(a>3) {
