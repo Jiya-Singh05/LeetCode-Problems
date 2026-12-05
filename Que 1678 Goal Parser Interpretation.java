@@ -2,6 +2,7 @@
 //   The Goal Parser will interpret "G" as the string "G", "()" as the string "o", and "(al)" as the string "al". The interpreted strings are then concatenated
 //   in the original order.
 
+
 // Given the string command, return the Goal Parser's interpretation of command.
 class Solution {
     public String interpret(String c) {
