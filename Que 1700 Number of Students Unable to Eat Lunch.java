@@ -2,6 +2,7 @@
 // and 1 respectively. All students stand in a queue. Each student either prefers square or circular 
 // sandwiches.
 
+
 // The number of sandwiches in the cafeteria is equal to the number of students. The sandwiches are
 // placed in a stack. At each step:
 
